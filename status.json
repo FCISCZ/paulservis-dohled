@@ -1,58 +1,58 @@
 {
-  "timestamp": "2026-12-19T11:48:38.939435+00:00",
+  "timestamp": "2026-12-19T16:52:05.989342+00:00",
   "check_interval_min": 15,
   "run": {
-    "started": "2026-12-19T11:41:34.078508+00:00",
-    "finished": "2026-12-19T11:48:38.939414+00:00",
-    "duration_s": 424.86,
+    "started": "2026-12-19T16:45:23.788208+00:00",
+    "finished": "2026-12-19T16:52:05.989316+00:00",
+    "duration_s": 402.2,
     "runner": "github-actions",
     "trigger": "schedule",
     "snmp_steps": [
       {
         "step": "snmp_nvr_analytika",
         "status": "ok",
-        "duration_s": 1.88,
-        "time": "2026-12-19T11:48:03.349005+00:00",
+        "duration_s": 1.84,
+        "time": "2026-12-19T16:51:37.153890+00:00",
         "detail": "NVR504-32B-IQ, 4 disku",
         "error": ""
       },
       {
         "step": "snmp_nvr_paulservis",
         "status": "ok",
-        "duration_s": 2.17,
-        "time": "2026-12-19T11:48:05.521738+00:00",
+        "duration_s": 2.07,
+        "time": "2026-12-19T16:51:39.219491+00:00",
         "detail": "NVR516-128, 16 disku",
         "error": ""
       },
       {
         "step": "snmp_nvr_fc",
         "status": "ok",
-        "duration_s": 2.06,
-        "time": "2026-12-19T11:48:07.583425+00:00",
+        "duration_s": 2.13,
+        "time": "2026-12-19T16:51:41.348106+00:00",
         "detail": "NVR302-32E2, 2 disku",
         "error": ""
       },
       {
         "step": "snmp_nvr_stavba",
         "status": "ok",
-        "duration_s": 1.91,
-        "time": "2026-12-19T11:48:09.491405+00:00",
+        "duration_s": 1.89,
+        "time": "2026-12-19T16:51:43.238848+00:00",
         "detail": "NVR504-32B-IQ, 4 disku",
         "error": ""
       },
       {
         "step": "snmp_nvr_chab",
         "status": "ok",
-        "duration_s": 1.99,
-        "time": "2026-12-19T11:48:11.481532+00:00",
+        "duration_s": 1.95,
+        "time": "2026-12-19T16:51:45.185799+00:00",
         "detail": "NVR304-32E2-P16, 4 disku",
         "error": ""
       },
       {
         "step": "snmp_nvr_mp_klise",
         "status": "ok",
-        "duration_s": 1.84,
-        "time": "2026-12-19T11:48:13.321938+00:00",
+        "duration_s": 2.1,
+        "time": "2026-12-19T16:51:47.288818+00:00",
         "detail": "NVR304-16X, 4 disku",
         "error": ""
       }
@@ -61,17 +61,17 @@
       {
         "step": "lte_snmp_vpn1",
         "status": "ok",
-        "duration_s": 12.4,
-        "time": "2026-12-19T11:48:25.726997+00:00",
+        "duration_s": 12.74,
+        "time": "2026-12-19T16:52:00.030452+00:00",
         "detail": "8/8 boxu",
         "error": ""
       },
       {
         "step": "lte_snmp_vpn5",
         "status": "ok",
-        "duration_s": 25.62,
-        "time": "2026-12-19T11:48:38.937576+00:00",
-        "detail": "12/12 boxu",
+        "duration_s": 18.7,
+        "time": "2026-12-19T16:52:05.986923+00:00",
+        "detail": "11/11 boxu",
         "error": ""
       }
     ]
@@ -80,45 +80,45 @@
     "vpn1": {
       "status": "ok",
       "error": "",
-      "time": "2026-12-19T11:48:38.939435+00:00",
+      "time": "2026-12-19T16:52:05.989342+00:00",
       "steps": [
         {
           "step": "system_info",
           "status": "ok",
-          "duration_s": 1.88,
-          "time": "2026-12-19T11:41:35.960608+00:00",
-          "detail": "hotelak VPN 01, uptime 10w6d17h3m",
+          "duration_s": 1.99,
+          "time": "2026-12-19T16:45:25.775099+00:00",
+          "detail": "hotelak VPN 01, uptime 10w6d22h6m50s",
           "error": ""
         },
         {
           "step": "l2tp_peers",
           "status": "ok",
-          "duration_s": 2.11,
-          "time": "2026-12-19T11:41:38.072526+00:00",
+          "duration_s": 1.82,
+          "time": "2026-12-19T16:45:27.595482+00:00",
           "detail": "16 peeru",
           "error": ""
         },
         {
           "step": "dhcp_leases",
           "status": "ok",
-          "duration_s": 2.22,
-          "time": "2026-12-19T11:41:40.292395+00:00",
+          "duration_s": 2.07,
+          "time": "2026-12-19T16:45:29.666053+00:00",
           "detail": "4 lease",
           "error": ""
         },
         {
           "step": "discovery",
           "status": "ok",
-          "duration_s": 13.78,
-          "time": "2026-12-19T11:41:54.068483+00:00",
+          "duration_s": 13.43,
+          "time": "2026-12-19T16:45:43.098388+00:00",
           "detail": "12 kamer, 63 ARP zaznamu",
           "error": ""
         },
         {
           "step": "ping",
           "status": "warn",
-          "duration_s": 73.64,
-          "time": "2026-12-19T11:43:07.709630+00:00",
+          "duration_s": 74.01,
+          "time": "2026-12-19T16:46:57.108196+00:00",
           "detail": "25 IP v 5 session (count=15), MK 12/13, kam 12/12 | OFFLINE: 192.168.50.5",
           "error": ""
         }
@@ -127,46 +127,46 @@
     "vpn5": {
       "status": "ok",
       "error": "",
-      "time": "2026-12-19T11:48:38.939435+00:00",
+      "time": "2026-12-19T16:52:05.989342+00:00",
       "steps": [
         {
           "step": "system_info",
           "status": "ok",
-          "duration_s": 1.89,
-          "time": "2026-12-19T11:43:09.603871+00:00",
-          "detail": "hotelak VPN 02, uptime 10w6d16h59m20s",
+          "duration_s": 1.87,
+          "time": "2026-12-19T16:46:58.982035+00:00",
+          "detail": "hotelak VPN 02, uptime 10w6d22h3m9s",
           "error": ""
         },
         {
           "step": "l2tp_peers",
           "status": "ok",
-          "duration_s": 1.9,
-          "time": "2026-12-19T11:43:11.502919+00:00",
-          "detail": "19 peeru",
+          "duration_s": 2.13,
+          "time": "2026-12-19T16:47:01.108825+00:00",
+          "detail": "18 peeru",
           "error": ""
         },
         {
           "step": "dhcp_leases",
           "status": "ok",
-          "duration_s": 2.23,
-          "time": "2026-12-19T11:43:13.737335+00:00",
+          "duration_s": 2.4,
+          "time": "2026-12-19T16:47:03.508555+00:00",
           "detail": "48 lease",
           "error": ""
         },
         {
           "step": "discovery",
           "status": "ok",
-          "duration_s": 4.73,
-          "time": "2026-12-19T11:43:18.463333+00:00",
-          "detail": "25 kamer, 50 ARP zaznamu",
+          "duration_s": 4.86,
+          "time": "2026-12-19T16:47:08.365832+00:00",
+          "detail": "24 kamer, 50 ARP zaznamu",
           "error": ""
         },
         {
           "step": "ping",
           "status": "warn",
-          "duration_s": 145.38,
-          "time": "2026-12-19T11:45:43.845792+00:00",
-          "detail": "46 IP v 5 session (count=15), MK 19/21, kam 24/25 | OFFLINE: 192.168.50.84, 192.168.0.254, 192.168.50.86",
+          "duration_s": 131.47,
+          "time": "2026-12-19T16:49:19.830988+00:00",
+          "detail": "45 IP v 5 session (count=15), MK 18/21, kam 23/24 | OFFLINE: 192.168.50.85, 192.168.50.84, 192.168.0.254, 192.168.50.86",
           "error": ""
         }
       ]
@@ -174,14 +174,14 @@
     "mk_netflix": {
       "status": "ok",
       "error": "",
-      "time": "2026-12-19T11:48:38.939435+00:00",
+      "time": "2026-12-19T16:52:05.989342+00:00",
       "steps": [
         {
           "step": "ping_local",
-          "status": "warn",
-          "duration_s": 92.62,
-          "time": "2026-12-19T11:47:16.463857+00:00",
-          "detail": "43/44 zije | OFFLINE: 192.168.74.48",
+          "status": "ok",
+          "duration_s": 90.48,
+          "time": "2026-12-19T16:50:50.308703+00:00",
+          "detail": "44/44 zije",
           "error": ""
         }
       ]
@@ -189,13 +189,13 @@
     "mk_klise": {
       "status": "error",
       "error": "timeout",
-      "time": "2026-12-19T11:48:38.939435+00:00",
+      "time": "2026-12-19T16:52:05.989342+00:00",
       "steps": [
         {
           "step": "system_info",
           "status": "error",
           "duration_s": 45.01,
-          "time": "2026-12-19T11:48:01.473274+00:00",
+          "time": "2026-12-19T16:51:35.315608+00:00",
           "detail": "expect hop mk_netflix→192.168.224.254",
           "error": "timeout"
         }
@@ -213,7 +213,7 @@
       "status": "online",
       "streams": null,
       "snmp": {
-        "snmp_time": "2026-12-19T11:48:03.348592+00:00",
+        "snmp_time": "2026-12-19T16:51:37.153377+00:00",
         "ip": "192.168.50.48",
         "model": "NVR504-32B-IQ",
         "fw": "NVR-B3615.43.30.260210",
@@ -255,7 +255,7 @@
       "status": "online",
       "streams": null,
       "snmp": {
-        "snmp_time": "2026-12-19T11:48:05.521647+00:00",
+        "snmp_time": "2026-12-19T16:51:39.219341+00:00",
         "ip": "192.168.50.253",
         "model": "NVR516-128",
         "fw": "NVR-B5101.39.52.251216",
@@ -357,7 +357,7 @@
       "status": "online",
       "streams": null,
       "snmp": {
-        "snmp_time": "2026-12-19T11:48:07.583350+00:00",
+        "snmp_time": "2026-12-19T16:51:41.348008+00:00",
         "ip": "192.168.50.50",
         "model": "NVR302-32E2",
         "fw": "NVR-B3112.39.56.260923",
@@ -389,7 +389,7 @@
       "status": "online",
       "streams": null,
       "snmp": {
-        "snmp_time": "2026-12-19T11:48:09.491322+00:00",
+        "snmp_time": "2026-12-19T16:51:43.238741+00:00",
         "ip": "192.168.50.51",
         "model": "NVR504-32B-IQ",
         "fw": "NVR-B3615.43.30.260210",
@@ -431,7 +431,7 @@
       "status": "online",
       "streams": null,
       "snmp": {
-        "snmp_time": "2026-12-19T11:48:11.481450+00:00",
+        "snmp_time": "2026-12-19T16:51:45.185699+00:00",
         "ip": "192.168.50.52",
         "model": "NVR304-32E2-P16",
         "fw": "NVR-B3112.38.44.240305",
@@ -473,7 +473,7 @@
       "status": "online",
       "streams": null,
       "snmp": {
-        "snmp_time": "2026-12-19T11:48:13.321866+00:00",
+        "snmp_time": "2026-12-19T16:51:47.288721+00:00",
         "ip": "192.168.224.50",
         "model": "NVR304-16X",
         "fw": "NVR-B5301.42.17.250415",
@@ -515,10 +515,10 @@
       "model": "CCR2004-16G-2S+",
       "bridge_ip": "192.168.50.254/24",
       "status": "online",
-      "last_check": "2026-12-19T11:48:38.939435+00:00",
+      "last_check": "2026-12-19T16:52:05.989342+00:00",
       "check_interval_min": 15,
       "routeros": "7.24.5",
-      "uptime": "10w6d17h3m",
+      "uptime": "10w6d22h6m50s",
       "identity": "hotelak VPN 01",
       "dhcp": {
         "pool_start": "192.168.50.150",
@@ -528,7 +528,7 @@
             "ip": "192.168.50.180",
             "mac": "74:4D:28:3B:A3:4E",
             "hostname": "VPN_client_1",
-            "last_seen": "5h24m12s",
+            "last_seen": "10h28m2s",
             "expires": "",
             "reserved": false
           },
@@ -536,7 +536,7 @@
             "ip": "192.168.50.189",
             "mac": "6C:F1:7E:85:F9:16",
             "hostname": "",
-            "last_seen": "1d6h44m29s",
+            "last_seen": "1d11h48m19s",
             "expires": "",
             "reserved": false
           },
@@ -544,7 +544,7 @@
             "ip": "192.168.50.179",
             "mac": "",
             "hostname": "",
-            "last_seen": "1d2h22m6s",
+            "last_seen": "1d7h25m56s",
             "expires": "",
             "reserved": false
           },
@@ -552,7 +552,7 @@
             "ip": "192.168.50.178",
             "mac": "88:26:3F:B2:01:9A",
             "hostname": "",
-            "last_seen": "1d2h13m34s",
+            "last_seen": "1d7h17m24s",
             "expires": "",
             "reserved": false
           }
@@ -594,10 +594,10 @@
       "model": "RB1100AHx4 Dude Ed.",
       "bridge_ip": "192.168.50.254/24",
       "status": "online",
-      "last_check": "2026-12-19T11:48:38.939435+00:00",
+      "last_check": "2026-12-19T16:52:05.989342+00:00",
       "check_interval_min": 15,
       "routeros": "7.24.5",
-      "uptime": "10w6d16h59m20s",
+      "uptime": "10w6d22h3m9s",
       "identity": "hotelak VPN 02",
       "dhcp": {
         "pool_start": "192.168.50.150",
@@ -663,7 +663,7 @@
             "ip": "192.168.50.180",
             "mac": "C4:79:05:82:D2:06",
             "hostname": "",
-            "last_seen": "12h43m21s",
+            "last_seen": "17h47m10s",
             "expires": "",
             "reserved": false
           },
@@ -855,7 +855,7 @@
             "ip": "192.168.50.196",
             "mac": "6C:F1:7E:D3:2E:B0",
             "hostname": "",
-            "last_seen": "1d6h28m58s",
+            "last_seen": "1d11h32m47s",
             "expires": "",
             "reserved": false
           },
@@ -975,7 +975,7 @@
             "ip": "192.168.50.178",
             "mac": "34:60:F9:2A:A2:32",
             "hostname": "ArcherC6",
-            "last_seen": "24s",
+            "last_seen": "18s",
             "expires": "",
             "reserved": false
           },
@@ -983,7 +983,7 @@
             "ip": "192.168.50.163",
             "mac": "38:B8:EB:C3:A0:AE",
             "hostname": "",
-            "last_seen": "12h6m15s",
+            "last_seen": "17h10m4s",
             "expires": "",
             "reserved": false
           }
@@ -1020,7 +1020,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "3d11h58m31s",
+      "uptime": "3d17h2m21s",
       "client_ip": "46.135.3.115",
       "lokace": "horeni",
       "tel": "",
@@ -1074,7 +1074,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w8h12m52s",
+      "uptime": "1w13h16m42s",
       "client_ip": "46.135.84.97",
       "lokace": "horeni",
       "tel": "",
@@ -1097,7 +1097,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w17h56m58s",
+      "uptime": "2w23h48s",
       "client_ip": "46.135.23.111",
       "lokace": "tvorba SW sasa",
       "tel": "",
@@ -1120,7 +1120,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "3d12h42m35s",
+      "uptime": "3d17h46m25s",
       "client_ip": "46.135.83.191",
       "lokace": "Usti, Bina",
       "tel": "",
@@ -1143,7 +1143,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2d12h30m33s",
+      "uptime": "2d17h34m23s",
       "client_ip": "46.135.87.155",
       "lokace": "",
       "tel": "",
@@ -1160,20 +1160,13 @@
         }
       ],
       "lte": {
-        "rssi": -53,
-        "rsrp": -80,
-        "rsrq": -11,
-        "sinr": 13,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "rssi": -51,
+        "rsrp": -82,
+        "rsrq": -14,
+        "sinr": 12,
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -56,
-          "rsrp": -82,
-          "rsrq": -10,
-          "sinr": 12
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -56,
@@ -1306,6 +1299,13 @@
           "rsrp": -80,
           "rsrq": -11,
           "sinr": 13
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -51,
+          "rsrp": -82,
+          "rsrq": -14,
+          "sinr": 12
         }
       ]
     },
@@ -1315,7 +1315,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w1h5m5s",
+      "uptime": "2w6h8m55s",
       "client_ip": "46.135.4.25",
       "lokace": "",
       "tel": "+420777329051",
@@ -1332,20 +1332,13 @@
         }
       ],
       "lte": {
-        "rssi": -50,
-        "rsrp": -74,
-        "rsrq": -9,
+        "rssi": -47,
+        "rsrp": -76,
+        "rsrq": -13,
         "sinr": 16,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -57,
-          "rsrp": -83,
-          "rsrq": -8,
-          "sinr": 10
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -51,
@@ -1478,6 +1471,13 @@
           "rsrp": -74,
           "rsrq": -9,
           "sinr": 16
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -47,
+          "rsrp": -76,
+          "rsrq": -13,
+          "sinr": 16
         }
       ]
     },
@@ -1487,7 +1487,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "4d16h40m23s",
+      "uptime": "4d21h44m13s",
       "client_ip": "46.135.93.221",
       "lokace": "",
       "tel": "+420770661352",
@@ -1505,19 +1505,12 @@
       ],
       "lte": {
         "rssi": -69,
-        "rsrp": -96,
-        "rsrq": -12,
-        "sinr": 10,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "rsrp": -97,
+        "rsrq": -13,
+        "sinr": 9,
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -70,
-          "rsrp": -97,
-          "rsrq": -12,
-          "sinr": 11
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -72,
@@ -1650,6 +1643,13 @@
           "rsrp": -96,
           "rsrq": -12,
           "sinr": 10
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -69,
+          "rsrp": -97,
+          "rsrq": -13,
+          "sinr": 9
         }
       ]
     },
@@ -1657,9 +1657,9 @@
       "num": "85",
       "vpn": "vpn5",
       "nvr": "nvr_paulservis",
-      "mk_status": "online",
+      "mk_status": "offline",
       "mk_expected": "run",
-      "uptime": "3h39m13s",
+      "uptime": "",
       "client_ip": "",
       "lokace": "",
       "tel": "+420770660256",
@@ -1667,20 +1667,20 @@
       "historie": [],
       "cams": [
         {
-          "ip": "192.168.50.174",
+          "ip": "192.168.50.185",
           "mac": "",
           "model": "",
           "ip_typ": "",
-          "status": "online",
+          "status": "nevycteno",
           "expected": "run"
         }
       ],
       "lte": {
-        "rssi": -71,
-        "rsrp": -97,
-        "rsrq": -10,
-        "sinr": 4,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rssi": null,
+        "rsrp": null,
+        "rsrq": null,
+        "sinr": null,
+        "snmp_time": ""
       },
       "lte_history": [
         {
@@ -1698,7 +1698,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2d16h27m22s",
+      "uptime": "2d21h31m12s",
       "client_ip": "46.135.24.143",
       "lokace": "",
       "tel": "+420770661458",
@@ -1715,20 +1715,13 @@
         }
       ],
       "lte": {
-        "rssi": -52,
-        "rsrp": -87,
-        "rsrq": -19,
-        "sinr": -8,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "rssi": -55,
+        "rsrp": -84,
+        "rsrq": -14,
+        "sinr": 0,
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -56,
-          "rsrp": -88,
-          "rsrq": -16,
-          "sinr": -2
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -61,
@@ -1861,6 +1854,13 @@
           "rsrp": -87,
           "rsrq": -19,
           "sinr": -8
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -55,
+          "rsrp": -84,
+          "rsrq": -14,
+          "sinr": 0
         }
       ]
     },
@@ -1870,7 +1870,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w1d11h23m22s",
+      "uptime": "2w1d16h27m12s",
       "client_ip": "46.135.89.204",
       "lokace": "",
       "tel": "+420770132004",
@@ -1887,20 +1887,13 @@
         }
       ],
       "lte": {
-        "rssi": -47,
-        "rsrp": -74,
-        "rsrq": -14,
+        "rssi": -49,
+        "rsrp": -75,
+        "rsrq": -12,
         "sinr": 3,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -47,
-          "rsrp": -76,
-          "rsrq": -15,
-          "sinr": 4
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -49,
@@ -2033,6 +2026,13 @@
           "rsrp": -74,
           "rsrq": -14,
           "sinr": 3
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -49,
+          "rsrp": -75,
+          "rsrq": -12,
+          "sinr": 3
         }
       ]
     },
@@ -2042,7 +2042,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "15h33m16s",
+      "uptime": "20h37m6s",
       "client_ip": "46.135.15.236",
       "lokace": "",
       "tel": "+420774434042",
@@ -2059,20 +2059,13 @@
         }
       ],
       "lte": {
-        "rssi": -53,
-        "rsrp": -81,
-        "rsrq": -11,
-        "sinr": 10,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "rssi": -54,
+        "rsrp": -82,
+        "rsrq": -13,
+        "sinr": 6,
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -55,
-          "rsrp": -80,
-          "rsrq": -10,
-          "sinr": 12
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -56,
@@ -2205,6 +2198,13 @@
           "rsrp": -81,
           "rsrq": -11,
           "sinr": 10
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -54,
+          "rsrp": -82,
+          "rsrq": -13,
+          "sinr": 6
         }
       ]
     },
@@ -2214,7 +2214,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w3d18h38m47s",
+      "uptime": "2w3d23h42m37s",
       "client_ip": "46.135.90.244",
       "lokace": "",
       "tel": "+420777920485",
@@ -2231,20 +2231,13 @@
         }
       ],
       "lte": {
-        "rssi": -65,
-        "rsrp": -95,
-        "rsrq": -15,
-        "sinr": 0,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "rssi": -62,
+        "rsrp": -92,
+        "rsrq": -13,
+        "sinr": -1,
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -61,
-          "rsrp": -86,
-          "rsrq": -9,
-          "sinr": 8
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -61,
@@ -2377,6 +2370,13 @@
           "rsrp": -95,
           "rsrq": -15,
           "sinr": 0
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -62,
+          "rsrp": -92,
+          "rsrq": -13,
+          "sinr": -1
         }
       ]
     },
@@ -2386,7 +2386,7 @@
       "nvr": "nvr_paulservis",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w1d9h59m16s",
+      "uptime": "2w1d15h3m6s",
       "client_ip": "46.135.4.161",
       "lokace": "",
       "tel": "+420774402518",
@@ -2404,19 +2404,12 @@
       ],
       "lte": {
         "rssi": -51,
-        "rsrp": -77,
-        "rsrq": -11,
-        "sinr": 0,
-        "snmp_time": "2026-12-19T11:48:25.726997+00:00"
+        "rsrp": -78,
+        "rsrq": -13,
+        "sinr": -2,
+        "snmp_time": "2026-12-19T16:52:00.030452+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:23.840397+00:00",
-          "rssi": -50,
-          "rsrp": -81,
-          "rsrq": -13,
-          "sinr": -1
-        },
         {
           "t": "2026-12-13T04:11:59.746534+00:00",
           "rssi": -54,
@@ -2549,6 +2542,13 @@
           "rsrp": -77,
           "rsrq": -11,
           "sinr": 0
+        },
+        {
+          "t": "2026-12-19T16:52:00.030452+00:00",
+          "rssi": -51,
+          "rsrp": -78,
+          "rsrq": -13,
+          "sinr": -2
         }
       ]
     },
@@ -2579,7 +2579,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1d18h8m54s",
+      "uptime": "1d23h12m43s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2602,7 +2602,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w1d10h36s",
+      "uptime": "2w1d15h4m25s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2633,7 +2633,7 @@
       "nvr": "nvr_chab",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "6d5h47m24s",
+      "uptime": "6d10h51m13s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2656,7 +2656,7 @@
       "nvr": "nvr_chab",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w4d4h7m37s",
+      "uptime": "1w4d9h11m26s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2679,7 +2679,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w1d3h1m28s",
+      "uptime": "1w1d8h5m17s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2710,7 +2710,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w2d23h59m49s",
+      "uptime": "2w3d5h3m38s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2757,7 +2757,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "13h15m3s",
+      "uptime": "18h18m52s",
       "client_ip": "",
       "lokace": "",
       "tel": "",
@@ -2801,7 +2801,7 @@
       "nvr": "nvr_chab",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w3d14h47m34s",
+      "uptime": "3h58m15s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420770661475",
@@ -2818,20 +2818,13 @@
         }
       ],
       "lte": {
-        "rssi": -59,
-        "rsrp": -85,
-        "rsrq": -11,
-        "sinr": 7,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rssi": -57,
+        "rsrp": -88,
+        "rsrq": -16,
+        "sinr": -2,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -56,
-          "rsrp": -88,
-          "rsrq": -17,
-          "sinr": 2
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -59,
@@ -2964,6 +2957,13 @@
           "rsrp": -85,
           "rsrq": -11,
           "sinr": 7
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -57,
+          "rsrp": -88,
+          "rsrq": -16,
+          "sinr": -2
         }
       ]
     },
@@ -2973,7 +2973,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w3d16h50m48s",
+      "uptime": "2w3d21h54m37s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420777170263",
@@ -2993,17 +2993,10 @@
         "rssi": -59,
         "rsrp": -83,
         "rsrq": -9,
-        "sinr": 14,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "sinr": 12,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -56,
-          "rsrp": -79,
-          "rsrq": -7,
-          "sinr": 17
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -60,
@@ -3136,6 +3129,13 @@
           "rsrp": -83,
           "rsrq": -9,
           "sinr": 14
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -59,
+          "rsrp": -83,
+          "rsrq": -9,
+          "sinr": 12
         }
       ]
     },
@@ -3145,7 +3145,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w3d18h40m26s",
+      "uptime": "2w3d23h44m15s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420770661526",
@@ -3162,20 +3162,13 @@
         }
       ],
       "lte": {
-        "rssi": -79,
+        "rssi": -78,
         "rsrp": -105,
-        "rsrq": -11,
-        "sinr": 6,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rsrq": -12,
+        "sinr": 0,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -77,
-          "rsrp": -106,
-          "rsrq": -13,
-          "sinr": 5
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -79,
@@ -3308,6 +3301,13 @@
           "rsrp": -105,
           "rsrq": -11,
           "sinr": 6
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -78,
+          "rsrp": -105,
+          "rsrq": -12,
+          "sinr": 0
         }
       ]
     },
@@ -3317,7 +3317,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w4d4h6m46s",
+      "uptime": "1w4d9h10m35s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420770661342",
@@ -3334,20 +3334,13 @@
         }
       ],
       "lte": {
-        "rssi": -72,
+        "rssi": -70,
         "rsrp": -96,
-        "rsrq": -9,
-        "sinr": 3,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rsrq": -11,
+        "sinr": -4,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -71,
-          "rsrp": -95,
-          "rsrq": -9,
-          "sinr": 8
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -71,
@@ -3480,6 +3473,13 @@
           "rsrp": -96,
           "rsrq": -9,
           "sinr": 3
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -70,
+          "rsrp": -96,
+          "rsrq": -11,
+          "sinr": -4
         }
       ]
     },
@@ -3489,7 +3489,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "2w3d18h40m18s",
+      "uptime": "2w3d23h44m7s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420776090941",
@@ -3507,19 +3507,12 @@
       ],
       "lte": {
         "rssi": -50,
-        "rsrp": -76,
+        "rsrp": -75,
         "rsrq": -10,
-        "sinr": 14,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "sinr": 15,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -50,
-          "rsrp": -75,
-          "rsrq": -10,
-          "sinr": 16
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -50,
@@ -3652,6 +3645,13 @@
           "rsrp": -76,
           "rsrq": -10,
           "sinr": 14
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -50,
+          "rsrp": -75,
+          "rsrq": -10,
+          "sinr": 15
         }
       ]
     },
@@ -3661,7 +3661,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "3d12h44m8s",
+      "uptime": "3d17h47m57s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420774498580",
@@ -3686,20 +3686,13 @@
         }
       ],
       "lte": {
-        "rssi": -63,
-        "rsrp": -88,
-        "rsrq": -9,
-        "sinr": 10,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rssi": -61,
+        "rsrp": -87,
+        "rsrq": -11,
+        "sinr": 8,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -63,
-          "rsrp": -88,
-          "rsrq": -10,
-          "sinr": 13
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -64,
@@ -3832,6 +3825,13 @@
           "rsrp": -88,
           "rsrq": -9,
           "sinr": 10
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -61,
+          "rsrp": -87,
+          "rsrq": -11,
+          "sinr": 8
         }
       ]
     },
@@ -3841,7 +3841,7 @@
       "nvr": "nvr_chab",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "3d21h34m40s",
+      "uptime": "4d2h38m29s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420775735423",
@@ -3858,20 +3858,13 @@
         }
       ],
       "lte": {
-        "rssi": -81,
-        "rsrp": -107,
-        "rsrq": -10,
-        "sinr": 3,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rssi": -82,
+        "rsrp": -106,
+        "rsrq": -9,
+        "sinr": 6,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -71,
-          "rsrp": -99,
-          "rsrq": -13,
-          "sinr": 0
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -74,
@@ -4004,6 +3997,13 @@
           "rsrp": -107,
           "rsrq": -10,
           "sinr": 3
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -82,
+          "rsrp": -106,
+          "rsrq": -9,
+          "sinr": 6
         }
       ]
     },
@@ -4013,7 +4013,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w4d4h6m49s",
+      "uptime": "1w4d9h10m38s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420774799234",
@@ -4030,20 +4030,13 @@
         }
       ],
       "lte": {
-        "rssi": -57,
-        "rsrp": -82,
-        "rsrq": -10,
+        "rssi": -58,
+        "rsrp": -83,
+        "rsrq": -11,
         "sinr": 13,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -59,
-          "rsrp": -82,
-          "rsrq": -9,
-          "sinr": 15
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -58,
@@ -4176,6 +4169,13 @@
           "rsrp": -82,
           "rsrq": -10,
           "sinr": 13
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -58,
+          "rsrp": -83,
+          "rsrq": -11,
+          "sinr": 13
         }
       ]
     },
@@ -4185,7 +4185,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w4d4h6m46s",
+      "uptime": "1w4d9h10m35s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420774485655",
@@ -4202,20 +4202,13 @@
         }
       ],
       "lte": {
-        "rssi": -59,
-        "rsrp": -84,
+        "rssi": -58,
+        "rsrp": -83,
         "rsrq": -10,
-        "sinr": 13,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "sinr": 6,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -57,
-          "rsrp": -84,
-          "rsrq": -10,
-          "sinr": 15
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -60,
@@ -4348,6 +4341,13 @@
           "rsrp": -84,
           "rsrq": -10,
           "sinr": 13
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -58,
+          "rsrp": -83,
+          "rsrq": -10,
+          "sinr": 6
         }
       ]
     },
@@ -4357,7 +4357,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "1w4d4h6m49s",
+      "uptime": "1w4d9h10m38s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420774419069",
@@ -4374,20 +4374,13 @@
         }
       ],
       "lte": {
-        "rssi": -50,
+        "rssi": -51,
         "rsrp": -77,
         "rsrq": -12,
-        "sinr": 16,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "sinr": 14,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -53,
-          "rsrp": -77,
-          "rsrq": -9,
-          "sinr": 16
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -53,
@@ -4520,6 +4513,13 @@
           "rsrp": -77,
           "rsrq": -12,
           "sinr": 16
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -51,
+          "rsrp": -77,
+          "rsrq": -12,
+          "sinr": 14
         }
       ]
     },
@@ -4529,7 +4529,7 @@
       "nvr": "nvr_stavba",
       "mk_status": "online",
       "mk_expected": "run",
-      "uptime": "5d14h13m34s",
+      "uptime": "5d19h17m23s",
       "client_ip": "",
       "lokace": "",
       "tel": "+420774786735",
@@ -4546,20 +4546,13 @@
         }
       ],
       "lte": {
-        "rssi": -47,
-        "rsrp": -80,
-        "rsrq": -19,
-        "sinr": -4,
-        "snmp_time": "2026-12-19T11:48:38.937576+00:00"
+        "rssi": -49,
+        "rsrp": -81,
+        "rsrq": -16,
+        "sinr": -2,
+        "snmp_time": "2026-12-19T16:52:05.986923+00:00"
       },
       "lte_history": [
-        {
-          "t": "2026-12-12T11:51:33.015151+00:00",
-          "rssi": -51,
-          "rsrp": -80,
-          "rsrq": -14,
-          "sinr": -1
-        },
         {
           "t": "2026-12-13T04:12:06.770834+00:00",
           "rssi": -53,
@@ -4692,6 +4685,13 @@
           "rsrp": -80,
           "rsrq": -19,
           "sinr": -4
+        },
+        {
+          "t": "2026-12-19T16:52:05.986923+00:00",
+          "rssi": -49,
+          "rsrp": -81,
+          "rsrq": -16,
+          "sinr": -2
         }
       ]
     },
@@ -4775,7 +4775,7 @@
       "typ": "lokalni",
       "vpn": null,
       "nvr": "nvr_paulservis",
-      "mk_status": "offline",
+      "mk_status": "online",
       "mk_expected": "run",
       "lokace": "AVE, parkoviste",
       "comment": "",
@@ -5316,7 +5316,7 @@
       "ip": "192.168.224.254",
       "model": "RB1100AHx4",
       "status": "offline",
-      "last_check": "2026-12-19T11:48:38.939435+00:00"
+      "last_check": "2026-12-19T16:52:05.989342+00:00"
     }
   ]
 }
